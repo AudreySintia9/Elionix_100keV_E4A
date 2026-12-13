@@ -1,7 +1,8 @@
 ## Overview
-Repository creates for fast running development process with configuration, which are the same from project to project.
+This repository is to help everyone in the lab access notes and information more easily for our lab's EBL system. Kindly do not share due to copyright issues. 
+If there is anything needed to be updated, let Audrey know thanks  ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧
 
-## Building
+## Simplified SOP
 ...
 
 ## Troubleshooting
